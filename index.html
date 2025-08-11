@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website</title>
+    <link rel="stylesheet" href="Assets/style.css">
+</head>
+<body>
+    <!-- navbar section -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="./index.html" class="logo"><img src="./Assets/Images/logo.png" alt=""></a>
+            
+            <ul class="nav-links">
+                <li class="nav-item">
+                    <a href="./index.html" class="nav-link">Home</a>
+                </li>
+                
+                <li class="nav-item">
+                    <a href="./About.html" class="nav-link">About</a>
+                </li>
+                
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        Cow and Buffalo Products
+                        <span class="dropdown-arrow"></span>
+                    </a>
+                    <div class="dropdown">
+                        <a href="./BeefMeat.html" class="dropdown-item">Beef Meat</a>
+                        <a href="./BeefOmasum.html" class="dropdown-item">Beef Omasum</a>
+                        <a href="./BeefTripe.html" class="dropdown-item">Beef Tripe</a>
+                    </div>
+                </li>
+                
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        Poultry Products
+                        <span class="dropdown-arrow"></span>
+                    </a>
+                    <div class="dropdown">
+                        <a href="./ChickenFeet.html" class="dropdown-item">Chicken Feet</a>
+                        <a href="./ChickenMiddleJointWings.html" class="dropdown-item">Chicken Middle Joint Wings</a>
+        
+                        <a href="./ChickenPaws.html" class="dropdown-item">Chicken Paws</a>
+                    </div>
+                </li>
+                
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        SeaFood Products
+                        <span class="dropdown-arrow"></span>
+                    </a>
+                    <div class="dropdown">
+                        <a href="./BlackPomfretFish.html" class="dropdown-item">Black Pomfret Fish</a>
+                        <a href="./Crabs.html" class="dropdown-item">Crabs</a>
+                        <a href="./CuttleFish.html" class="dropdown-item">Cuttle Fish</a>
+                        <a href="./CuttleFishBone.html" class="dropdown-item">Cuttle Fish Bone</a>
+                        <a href="./IndianMackerelFish.html" class="dropdown-item">Indian Mackerel Fish</a>
+                        <a href="./LeatherJacketFish.html" class="dropdown-item">Leather Jacket Fish</a>
+                        <a href="./LoligoSquids.html" class="dropdown-item">Loligo Squids</a>
+                        <a href="./RibbonFish.html" class="dropdown-item">Ribbon Fish</a>
+                        <a href="./TopShell.html" class="dropdown-item">Top Shell</a>
+                        <a href="./WhitePomfretFish.html" class="dropdown-item">White Pomfret Fish</a>
+                    </div>
+                </li>
+                
+                <li class="nav-item">
+                      <a href="./Contact.html" class="nav-link">Contact Us</a>
+                </li>
+            </ul>
+            
+            <div class="mobile-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+    <!-- navbar section end -->
+
+<!-- slider section -->
+   <div class="slider-container">
+
+        <div class="slider-wrapper">
+            <div class="slider-track" id="sliderTrack">
+                <div class="slide">
+                    <img src="./Assets/Images/slider images/slider1.jpeg" alt="Beef Products"  >
+                    <div class="slide-overlay">
+                        
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="./Assets/Images/slider images/slider2.jpeg" alt="Buffalo Meat"  >
+                    <div class="slide-overlay">
+                        
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="./Assets/Images/slider images/slider3.jpeg" alt="Chicken Products"  >
+                    <div class="slide-overlay">
+                     
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="./Assets/Images/slider images/slider4.jpeg" alt="Chicken Wings"  >
+                    <div class="slide-overlay">
+                        
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="./Assets/Images/slider images/slider5.jpeg" alt="Seafood Selection"  >
+                    <div class="slide-overlay">
+                       
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="./Assets/Images/slider images/slider6.jpeg" alt="Fish Varieties"  >
+                    <div class="slide-overlay">
+                        
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="./Assets/Images/slider images/slider7.jpeg" alt="Crabs and Shellfish"  >
+                    <div class="slide-overlay">
+                        
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="./Assets/Images/slider images/slider8.jpeg" alt="Cuttle Fish"  >
+                    <div class="slide-overlay">
+                        
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="./Assets/Images/slider images/slider9.jpeg" alt="Quality Assurance"  >
+                    <div class="slide-overlay">
+                      
+                    </div>
+                </div>
+            </div>
+
+            <button class="nav-arrow prev" id="prevBtn" aria-label="Previous slide">‹</button>
+            <button class="nav-arrow next" id="nextBtn" aria-label="Next slide">›</button>
+        </div>
+
+        <div class="dots-container" id="dotsContainer"></div>
+
+        <div class="progress-container">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+        <div class="thumbnails-container" id="thumbnailsContainer"></div>
+
+    </div>
+<!-- slider section end -->
+
+<!-- hero section -->
+<section class="hero-section">
+        <!-- Background Animation Elements -->
+        <div class="hero-bg-elements">
+            <div class="floating-shape"></div>
+            <div class="floating-shape"></div>
+            <div class="floating-shape"></div>
+            <div class="floating-shape"></div>
+        </div>
+
+        <div class="hero-container">
+            <!-- Left Content Section -->
+            <div class="hero-content">
+                <h1 class="hero-heading">Premium Quality Food Products</h1>
+                
+                <p class="hero-paragraph">
+                    Welcome to our world-class food distribution company, where quality meets excellence. We specialize in sourcing and delivering the finest meat, poultry, and seafood products to discerning customers worldwide.
+                </p>
+                
+                <p class="hero-paragraph">
+                    Our commitment to freshness, sustainability, and customer satisfaction drives everything we do. From farm to table, we ensure every product meets our rigorous quality standards and exceeds your expectations.
+                </p>
+                
+                <a href="#learn-more" class="learn-more-btn">
+                    Learn More
+                    <span class="btn-icon">→</span>
+                </a>
+
+                    </div>
+
+            <!-- Right Image Section -->
+            <div class="hero-image">
+                <div class="image-container">
+                    <img src="./Assets/Images/Hero img.jpeg" 
+                         alt="Premium food products display" 
+                         class="main-image"
+                          >
+                    
+                    <!-- Decorative Elements -->
+                    <div class="image-decoration decoration-1"></div>
+                    <div class="image-decoration decoration-2"></div>
+                    <div class="image-decoration decoration-3"></div>
+                </div>
+            </div>
+        </div>
+     </section>
+
+ <!-- hero section end -->
+
+ <!-- gallery section -->
+ <section class="gallery-section" id="gallery" aria-label="Product image gallery">
+   <div class="gallery-header">
+     <h2 class="gallery-title">Product Gallery</h2>
+     <p class="gallery-subtitle">A vibrant mosaic of our premium selections</p>
+   </div>
+
+   <div class="gallery-grid">
+     <figure class="gallery-card reveal mosaic-wide" tabindex="0">
+       <img src="./Assets/Images/product one.jpeg" alt="Assorted fresh seafood on ice"   />
+     </figure>
+      <figure class="gallery-card reveal mosaic-wide" tabindex="0">
+       <img src="./Assets/Images/product two.jpeg" alt="Assorted fresh seafood on ice"   />
+       </figcaption>
+     </figure>
+      <figure class="gallery-card reveal mosaic-wide" tabindex="0">
+       <img src="./Assets/Images/product three.jpeg" alt="Assorted fresh seafood on ice"   />
+     </figure>
+      <figure class="gallery-card reveal mosaic-wide" tabindex="0">
+       <img src="./Assets/Images/product four.jpeg" alt="Assorted fresh seafood on ice"   />
+     </figure>
+
+    
+  
+    
+   </div>
+ </section>
+ <!-- gallery section end -->
+
+  <!-- footer section -->
+  <footer class="site-footer" aria-label="Footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+            <a href="./index.html" class="logo"><img src="./Assets/Images/logo.png" alt="star line coparate"></a>
+        <p class="footer-tagline">Quality meats, poultry, and seafood delivered with care.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <div class="footer-column">
+          <h4 class="footer-heading">Main</h4>
+          <ul class="footer-links">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./About.html">About</a></li>
+            <li><a href="./Contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4 class="footer-heading">Cow & Buffalo</h4>
+          <ul class="footer-links">
+            <li><a href="./BeefMeat.html">Beef Meat</a></li>
+            <li><a href="BeefOmasum.html">Beef Omasum</a></li>
+            <li><a href="./BeefTripe.html">Beef Tripe</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4 class="footer-heading">Poultry</h4>
+          <ul class="footer-links">
+            <li><a href="./ChickenFeet.html">Chicken Feet</a></li>
+            <li><a href="ChickenMiddleJointWings.html">Chicken Middle Joint Wings</a></li>
+            <li><a href="./ChickenPaws.html">Chicken Paws</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4 class="footer-heading">SeaFood</h4>
+          <ul class="footer-links">
+            <li><a href="./BlackPomfretFish.html">Black Pomfret Fish</a></li>
+            <li><a href="./Crabs.html">Crabs</a></li>
+            <li><a href="./CuttleFish.html">Cuttle Fish</a></li>
+            <li><a href="./CuttleFishBone.html">Cuttle Fish Bone</a></li>
+            <li><a href="./IndianMackerelFish.html">Indian Mackerel Fish</a></li>
+                     </ul>
+        </div>
+         <div class="footer-column">
+          <h4 class="footer-heading">SeaFood</h4>
+          <ul class="footer-links">
+            <li><a href="./LeatherJacketFish.html">Leather Jacket Fish</a></li>
+            <li><a href="./LoligoSquids.html">Loligo Squids</a></li>
+            <li><a href="./RibbonFish.html">Ribbon Fish</a></li>
+            <li><a href="./TopShell.html">Top Shell</a></li>
+            <li><a href="./WhitePomfretFish.html">White Pomfret Fish</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <small>© <span class="footer-year"></span> StarLineCoparate. All rights reserved.</small>
+    </div>
+  </footer>
+  <!-- footer section end -->
+
+  <script src="Assets/app.js"></script>
+</body>
+</html>
